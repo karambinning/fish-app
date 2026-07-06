@@ -1,0 +1,14 @@
+{
+  "name": "FISH — a KAMPING module",
+  "short_name": "FISH",
+  "description": "Catch your first UK freshwater fish today: field plan, spots, conditions, dossiers and progression.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#070e1c",
+  "theme_color": "#04080f",
+  "orientation": "portrait",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}

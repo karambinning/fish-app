@@ -1,0 +1,82 @@
+{
+  "perch": {
+    "identify": "Unmistakable: 5–9 bold dark vertical bars on an olive-green flank, two separate dorsal fins (the front one spiny), and bright red-orange pelvic, anal and tail fins. A dark blotch sits at the rear of the spiny dorsal.",
+    "similar": "Ruffe (smaller, joined dorsals, no bars) and zander (slimmer, fang-like teeth, no red fins). The twin dorsals + stripes make perch easy.",
+    "habitat": "Everywhere — lakes, canals, rivers, ponds, reservoirs. Loves structure: reed beds, lock gates, moored boats, fallen trees, drop-offs.",
+    "distribution": "Native and abundant across England, Wales and most of Europe. One of the most widespread UK freshwater fish.",
+    "behaviour": "A shoaling ambush predator when small, becoming solitary as a 'big stripey'. Hunts most actively at dawn and dusk; fry-bashing perch herd small fish against the bank.",
+    "season": "Feeds hard autumn–winter; the biggest perch are caught in cold, clear water."
+  },
+  "roach": {
+    "identify": "Silvery, fairly deep body, blue-grey back, reddish-orange fins (especially pelvic and anal) and a distinctly red iris. The dorsal fin starts level with the pelvic fins, and the mouth is straight/slightly down-turned.",
+    "similar": "Rudd (more golden, upturned mouth, dorsal set further back, brighter red fins) and roach×bream hybrids (deeper, longer anal fin). The eye is the giveaway: roach = red iris.",
+    "habitat": "Almost any water — rivers, canals, lakes, drains and ponds. Favours steady glides, towpath margins and clear stillwaters.",
+    "distribution": "The most widespread coarse fish in the UK and across Europe; thrives in a huge range of conditions.",
+    "behaviour": "A tight-shoaling fish that turns as one to confuse predators. Feeds throughout the water column; big roach feed confidently in low light at dusk.",
+    "season": "All year; the largest roach feed best in cold, clear winter water."
+  },
+  "common-carp": {
+    "identify": "Deep, powerful golden-bronze body fully covered in large scales, with two pairs of barbels around a protrusible, rubbery mouth and a long dorsal fin. Mirror (patchy big scales) and leather (near-scaleless) carp are the same species.",
+    "similar": "Crucian carp (smaller, no barbels, rounded) and F1 hybrids. True common carp have 4 barbels and a long-based dorsal fin.",
+    "habitat": "Lakes, gravel pits, estate ponds, slow rivers and canals. Roots in soft silt; loves margins, snags, lily beds and gravel bars.",
+    "distribution": "Introduced across the UK and the world; naturalised and stocked almost everywhere. Native to the Danube basin.",
+    "behaviour": "Wary, intelligent and powerful. Patrols set routes, feeds in cloudy 'mud clouds', and basks high in the water on warm days.",
+    "season": "Late spring to autumn; warm summer days and nights are peak."
+  },
+  "pike": {
+    "identify": "A long, torpedo-shaped olive-and-cream predator with the dorsal and anal fins set far back, a broad duck-billed snout, and a mouth full of backward-pointing teeth. Flank mottling breaks up its outline in weed.",
+    "similar": "Nothing really — no other UK freshwater fish has the elongated body, rearward fins and toothed bill. (Zander is far slimmer with spiny dorsals.)",
+    "habitat": "Lakes, reservoirs, rivers, canals and drains. Lurks at weed-bed edges, drop-offs, bays, and slacks beside flow.",
+    "distribution": "Widespread across the UK and the Northern Hemisphere; the apex predator of most still and slow waters.",
+    "behaviour": "A lie-in-wait ambush hunter that strikes in milliseconds, then lies up to digest. Bigger fish (the females) are largely solitary.",
+    "season": "Autumn through winter; cold water concentrates big pike. Always use a wire trace."
+  },
+  "tench": {
+    "identify": "Thick-set, dark olive-green with tiny embedded scales, a heavy slime coat, a powerful rounded (paddle) tail, small red eyes and a single short barbel at each mouth corner. Males have spoon-shaped pelvic fins.",
+    "similar": "Unmistakable — the rounded tail, tiny scales, red eye and dark olive colour are unique among UK coarse fish.",
+    "habitat": "Weedy, silty lakes, estate ponds, canals and slow rivers. Loves dense weed, lily beds and soft margins.",
+    "distribution": "Native and widespread across England and lowland Europe; stocked into many stillwaters.",
+    "behaviour": "A shy, bottom-rooting fish that betrays itself with strings of pin-prick bubbles and rolling at dawn. Feeds hard in warm weather, dormant in cold.",
+    "season": "Late spring and early summer at first light is the classic tench time."
+  },
+  "bream": {
+    "identify": "A deep, very flat-sided 'slab' — bronze-brown in big adults, silvery in young 'skimmers' — with a long anal fin, a thick slime coat and a down-turned, tube-like protrusible mouth.",
+    "similar": "Silver bream (smaller, brighter, larger eye) and roach/bream hybrids. The deep slabby body and long anal fin mark the common (bronze) bream.",
+    "habitat": "Deep, slow lowland rivers, drains, canals and rich stillwaters with soft bottoms.",
+    "distribution": "Widespread across lowland England and Europe; the staple of many match fisheries.",
+    "behaviour": "Moves in large, slow shoals grazing the bottom, leaving feeding craters and clouds of colour. Feeds best at night and dawn.",
+    "season": "Late spring through summer and on mild nights."
+  },
+  "chub": {
+    "identify": "A powerful, broad-shouldered river fish with large dark-edged scales, a big blunt head and a very wide rubbery mouth. The anal fin is convex (rounded outward) — the key feature separating chub from dace.",
+    "similar": "Dace (much smaller, slimmer, concave anal fin) and orfe. Chub are bigger-headed, broader, with that rounded anal fin.",
+    "habitat": "Rivers and streams — under overhanging trees, undercut banks, weir pools, creases and steady glides.",
+    "distribution": "Widespread in English and Welsh rivers; present in the River Soar system.",
+    "behaviour": "Greedy but extremely wary — bolts at a clumsy footfall or shadow. Will eat almost anything, from insects to small fish to fallen fruit.",
+    "season": "Autumn and winter, especially in coloured, falling water."
+  },
+  "barbel": {
+    "identify": "A streamlined bronze-flanked river torpedo with a flat belly, a deeply forked tail, a long snout and four sensory barbels around an underslung, rubber-lipped mouth.",
+    "similar": "Unmistakable — the four barbels, underslung mouth and flat belly are unique. (Gudgeon look similar but are tiny with two barbels.)",
+    "habitat": "Clean, well-oxygenated flowing water — gravel runs, weir pools and steady glides on rivers.",
+    "distribution": "Native to eastern English rivers; stocked elsewhere including the River Soar, where numbers are recovering.",
+    "behaviour": "A bottom-hugging fish that roots gravel for food and fights ferociously, using current and pure muscle. Often feeds at dusk and into dark.",
+    "season": "Summer and autumn, especially in warm or rising, coloured water."
+  },
+  "gudgeon": {
+    "identify": "A small, slender, bottom-living fish with a rounded snout, a single pair of barbels at the mouth corners, and a row of dark blotches along the flank. Looks like a miniature barbel.",
+    "similar": "Juvenile barbel (4 barbels vs 2) and stone loach (no row of blotches, more eel-like). Gudgeon have just one pair of barbels.",
+    "habitat": "Shallow gravel runs on rivers and canals; clean, well-oxygenated water.",
+    "distribution": "Widespread in UK rivers and canals; an indicator of decent water quality.",
+    "behaviour": "Lives in loose shoals resting on the bottom on its pectoral fins; stirs gravel with its barbels for tiny invertebrates. Bites confidently in daylight.",
+    "season": "All year — reliable, easy summer sport, perfect for a first fish."
+  },
+  "rudd": {
+    "identify": "A golden, deep-bodied fish with vivid blood-red fins and a distinctly upturned mouth. The dorsal fin sits well behind the pelvic fins — the key separation from the similar roach.",
+    "similar": "Roach (silvery, red iris, straight mouth, dorsal level with pelvics). Rudd are more golden, with an upturned mouth and a set-back dorsal.",
+    "habitat": "Weedy, clear lakes, gravel pits, slow drains and ponds. Feeds high in the water near the surface.",
+    "distribution": "Widespread across the UK and lowland Europe, though sometimes out-competed by stocked roach.",
+    "behaviour": "A surface- and mid-water feeder that takes emerging insects from the film — unusual among bottom-oriented cyprinids. Shoals in warm, weedy bays.",
+    "season": "Summer — warm, bright afternoons and evenings bring rudd up to feed."
+  }
+}

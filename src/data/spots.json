@@ -1,0 +1,152 @@
+[
+  {
+    "id": "loughborough-canal-basin",
+    "name": "Canal Basin Bridge",
+    "water": "Loughborough Canal Basin",
+    "coords": [52.7725, -1.2062],
+    "verified": true,
+    "verifiedDate": "2026-06-02",
+    "species": ["perch", "roach"],
+    "difficulty": "Beginner",
+    "access": "Easy, level towpath access at the canal basin by the bridge — beginner-friendly and sheltered.",
+    "parking": "Canal basin car park nearby",
+    "permit": "Loughborough Soar AS day ticket (dawn–dusk) — canal, open all year; or LSAS E-day ticket on your phone",
+    "bestBait": "Maggots",
+    "notes": "VERIFIED 2 June 2026 — 3 perch + 1 roach on maggots/float. Fish the LEFT (slack-water) bank, not the shaded/flowing right side: perch ambush in the calm zone. Float depth is critical — set deeper than instinct suggests; shallow produced nothing, deeper produced every fish.",
+    "catchHistory": [
+      { "date": "2026-06-02", "catch": "3 Perch + 1 Roach", "bait": "Maggots", "method": "Float — adjusted deeper mid-session" }
+    ]
+  },
+  {
+    "id": "bishops-meadow",
+    "name": "Bishop's Meadow",
+    "water": "River Soar / Loughborough Navigation",
+    "coords": [52.7693, -1.2050],
+    "species": ["roach", "perch", "bream", "chub", "gudgeon"],
+    "difficulty": "Beginner",
+    "access": "Open parkland on the edge of Loughborough town centre with easy, level bank access and a riverside path. Family-friendly.",
+    "parking": "Free parking at Bishop's Meadow / nearby town-centre car parks",
+    "permit": "Loughborough Soar Angling Society — open all year (Swingbridge to Bishop's Meadow lock section)",
+    "notes": "A superb beginner's water — steady canal-paced flow, plenty of small roach, perch and gudgeon close in. Fish the tow-path margins with maggot under a float."
+  },
+  {
+    "id": "loughborough-canal",
+    "name": "Loughborough Canal (Town Centre)",
+    "water": "Grand Union Canal — Loughborough Arm",
+    "coords": [52.7748, -1.2018],
+    "species": ["roach", "perch", "gudgeon", "bream"],
+    "difficulty": "Beginner",
+    "access": "Hard tow-path access through the town centre — flat, safe and walkable, ideal for first-timers and short sessions.",
+    "parking": "Park on Swingbridge Road, then walk down to the towpath",
+    "permit": "Loughborough Soar AS day ticket (dawn–dusk) — buy before you go or use the LSAS E-day ticket; canal open all year",
+    "notes": "Classic canal fishing. Drop a pole or whip into the near shelf with single maggot for non-stop roach, perch and gudgeon. Watch for boats."
+  },
+  {
+    "id": "zouch-cut",
+    "name": "Zouch Cut",
+    "water": "River Soar (Zouch)",
+    "coords": [52.8170, -1.2640],
+    "species": ["chub", "barbel", "roach", "perch", "gudgeon"],
+    "difficulty": "Intermediate",
+    "access": "Rural river stretch near Zouch with grassy banks; some swims need a short walk from the road.",
+    "parking": "Limited roadside parking near Zouch bridge",
+    "permit": "Loughborough Soar Angling Society",
+    "notes": "A characterful river cut with pace and depth. Trot a float for roach and chub, or ledger meat/pellet on the deeper water for the returning Soar barbel."
+  },
+  {
+    "id": "barrow-on-soar",
+    "name": "Barrow-on-Soar (Barrow Deeps)",
+    "water": "River Soar",
+    "coords": [52.7510, -1.1470],
+    "species": ["barbel", "chub", "bream", "roach", "perch", "gudgeon"],
+    "difficulty": "Intermediate",
+    "access": "Village riverside with deeper water ('Barrow Deeps'); a mix of open and tree-lined swims.",
+    "parking": "Village parking near the Soar bridge and moorings",
+    "permit": "Loughborough Soar Angling Society",
+    "notes": "One of the Soar's better-known stretches. The 'Deeps' hold good bream and chub, with barbel showing as stocks recover. Feeder tactics excel here."
+  },
+  {
+    "id": "stonebow-pool",
+    "name": "Stonebow Pool",
+    "water": "Stillwater (LSAS lake)",
+    "coords": [52.7600, -1.1880],
+    "species": ["common-carp", "tench", "bream", "rudd", "perch"],
+    "difficulty": "Beginner",
+    "access": "Enclosed club stillwater near the Stonebow / washlands area with comfortable pegged banks.",
+    "parking": "Park respectfully on Lindisfarne Drive",
+    "permit": "Loughborough Soar AS ticket — Stonebow opens 7am–dusk only (no dawn start)",
+    "notes": "A small settling pond by the Black Brook holding rudd, roach, perch and tench — LSAS rate it ideal for novices. Float-fish the margins. Note: opens at 7am, so for a dawn start fish the canal instead."
+  },
+  {
+    "id": "pillings-lock",
+    "name": "Pillings Lock Marina",
+    "water": "River Soar / marina basin",
+    "coords": [52.7850, -1.2150],
+    "species": ["common-carp", "tench", "bream", "roach", "perch"],
+    "difficulty": "Beginner",
+    "access": "Marina and river junction with parking, a café nearby and generally easy bankside access.",
+    "parking": "On-site marina parking",
+    "permit": "Check local LSAS / marina permit requirements before fishing",
+    "notes": "Slacker, deeper water around the marina holds bream and the occasional carp. Comfortable, sheltered swims — good for a relaxed session with facilities to hand."
+  },
+  {
+    "id": "sileby-mill",
+    "name": "Sileby Mill",
+    "water": "River Soar (Sileby)",
+    "coords": [52.7340, -1.1180],
+    "species": ["chub", "barbel", "bream", "roach", "gudgeon"],
+    "difficulty": "Intermediate",
+    "access": "River and weir area by Sileby Mill with a boatyard and café; varied swims above and below the weir.",
+    "parking": "Parking at Sileby Mill boatyard/café",
+    "permit": "Loughborough Soar Angling Society (river); confirm weir-pool access locally",
+    "notes": "Weir-pool oxygen pulls in chub and barbel. Trot the steady glides for roach, or fish meat/pellet in the pacey water below the mill."
+  },
+  {
+    "id": "stanford-reservoir",
+    "name": "Stanford Reservoir",
+    "water": "Reservoir (Severn Trent / Welford & District AS)",
+    "coords": [52.4540, -1.1310],
+    "species": ["pike", "perch", "roach", "rudd", "bream"],
+    "difficulty": "Advanced",
+    "access": "Large open reservoir on the Leicestershire/Northamptonshire border. Exposed banks; weather-dependent.",
+    "parking": "Designated reservoir parking (permit holders)",
+    "permit": "Controlled by the local angling club / water company — membership or permit required",
+    "notes": "Big, open water best suited to confident anglers. A noted pike venue in winter — deadbaits and lures over the drop-offs. Watch the wind."
+  },
+  {
+    "id": "swithland-reservoir",
+    "name": "Swithland Reservoir",
+    "water": "Reservoir (Severn Trent)",
+    "coords": [52.7050, -1.1760],
+    "species": ["pike", "perch", "roach", "bream"],
+    "difficulty": "Advanced",
+    "access": "Scenic Charnwood reservoir surrounded by woodland; access is restricted and controlled.",
+    "parking": "Restricted — permit-holder access only",
+    "permit": "Severn Trent / controlling club permit required — check before travelling",
+    "notes": "A picturesque but tightly controlled water. Confirm access and rules in advance. Holds good pike and perch around the deeper margins."
+  },
+  {
+    "id": "cropston-reservoir",
+    "name": "Cropston Reservoir",
+    "water": "Reservoir (Severn Trent, Bradgate Park)",
+    "coords": [52.6810, -1.1830],
+    "species": ["pike", "perch", "roach", "bream"],
+    "difficulty": "Advanced",
+    "access": "Set below Bradgate Park in Charnwood. Access is restricted and permit-controlled.",
+    "parking": "Bradgate Park car parks nearby (no bankside parking)",
+    "permit": "Severn Trent / controlling club permit required — restricted access",
+    "notes": "A wild-feeling reservoir under the deer park. Pike and big perch are the draw. Always verify access permissions first — much of the bank is protected."
+  },
+  {
+    "id": "groby-pool",
+    "name": "Groby Pool",
+    "water": "Natural lake (SSSI)",
+    "coords": [52.6630, -1.2280],
+    "species": ["common-carp", "tench", "rudd", "bream", "perch", "pike"],
+    "difficulty": "Intermediate",
+    "access": "The largest natural water in Leicestershire and a Site of Special Scientific Interest — sensitive habitat; fishing is restricted.",
+    "parking": "Small public car park near the pool",
+    "permit": "Restricted — SSSI; check current fishing permissions and bird-conservation rules before casting",
+    "notes": "Historic natural lake rich in wildlife. Because it's an SSSI, conservation comes first — confirm whether fishing is permitted and where. Beautiful tench and rudd water where access allows."
+  }
+]
